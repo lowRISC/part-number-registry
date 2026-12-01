@@ -30,6 +30,7 @@ The following version and part type numbers have been allocated:
 | 1       | 0x000     | [OpenTitan Earl Grey][earlgrey]
 | 1       | 0x001     | [OpenTitan Darjeeling][darjeeling]
 | 1       | 0x002     | [OpenTitan Earl Grey 2][earlgrey2]
+| 1       | 0x003     | OpenTitan Peppermint[^peppermint]
 | 1       | 0x100     | [Ibex Demo System][demo-system] | At present Ibex Demo System has no strict versioning so all instances will use version 1
 | 1       | 0x101     | [Sonata system][sonata]
 | 1       | 0x200     | [CHERI Mocha][mocha]
@@ -83,6 +84,7 @@ This specifies all valid allocations of currently allocated version, part type a
 | 1       | 0x001     | 3        | [OpenTitan Darjeeling][darjeeling] combined TAP
 | 1       | 0x002     | 1        | [OpenTitan Earl Grey 2][earlgrey2] RV_DM RISC-V debug module
 | 1       | 0x002     | 2        | [OpenTitan Earl Grey 2][earlgrey2] Lifecycle controller
+| 1       | 0x003     | 3        | OpenTitan Peppermint[^peppermint] combined TAP
 | 1       | 0x100     | 1        | [Ibex Demo System][demo-system] RV_DM RISC-V debug module
 | 1       | 0x101     | 1        | [Sonata System][sonata] RV_DM RISC-V debug module
 | 1       | 0x200     | 1        | [CHERI Mocha][mocha] RV_DM RISC-V debug module
@@ -93,3 +95,5 @@ This specifies all valid allocations of currently allocated version, part type a
 [demo-system]: https://github.com/lowRISC/ibex-demo-system/blob/af43c851580c89d0f24d9010865faeb0b32af1ee/rtl/system/jtag_id_pkg.sv
 [sonata]: https://github.com/lowRISC/sonata-system/blob/71f2a24425d10df38107a2ae8f954400a366047f/rtl/system/jtag_id_pkg.sv
 [mocha]: https://github.com/lowRISC/mocha/blob/6122cb1b6d0c43181eeaf23e738bc977723a1361/hw/top_chip/rtl/jtag_id_pkg.sv
+
+[^peppermint]: Peppermint has not been released yet.
